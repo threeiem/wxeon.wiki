@@ -4,5 +4,5 @@ WXeon uses METAR data to mimic outside lighting and weather conditions using Dot
 
 ## VSCode Setup
 
- * [ESP8266 Setup](ESP8622)
+ * [ESP8266 Setup](ESP8266)
  * DotStar Setup
