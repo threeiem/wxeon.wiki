@@ -1,10 +1,8 @@
-# ESP8266 Setup
-
-## Arduino IDE 1.8.8+
+# Arduino IDE 1.8.8+
 
 The [Arduino IDE 1.8.8+](https://www.arduino.cc/en/Main/Software) is required. Please install it from the download page. Due to the sandbox environment the **Microsoft Store's version of the Arduino IDE is NOT SUPPORTED**.
 
-### ESP8266 Add-On
+## ESP8266 Add-On
 
 You will need to install the ESP8266 add-on for Adruino IDE.
 
@@ -12,9 +10,11 @@ You will need to install the ESP8266 add-on for Adruino IDE.
 * For **Additional Boards Manager URLs** enter: http://arduino.esp8266.com/stable/package_esp8266com_index.json
 * Click the “OK” button
 
-## VSCode Adruino Extension 
+# Visual Studio Code Adruino Extension 
 
-You must install Arduino IDE version 1.8.8+ for the extension to work. The extension can be installed directly from the Marketplace within Visual Studio Code by searching for Arduino (by Microsoft).
+[Visual Studio Code](https://code.visualstudio.com/) (VSCode) and the Arduino extension are available for free from Microsoft. **You must install Arduino IDE version 1.8.8+ for the extension to work** (See above). The Arduino extension can be installed directly from the Marketplace within VSCode by searching for Arduino.
+
+## Installation
 
 ### Installation via the Command Pallet
 
