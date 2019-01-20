@@ -1,6 +1,6 @@
 # WXeon METAR Visualization
 
-WXeon uses METAR data to mimic outside lighting and weather conditions using DotStar LEDs and a ESP8266
+WXeon uses [api.weather.gov](https://forecast-v3.weather.gov/documentation?preview=stations/KAVL/observations/current|application/vnd.noaa.obs+raw) data to mimic outside lighting and weather conditions using DotStar LEDs and a ESP8266
 
 ## Development Environment Setup
 
