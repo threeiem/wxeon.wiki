@@ -6,4 +6,4 @@ WXeon uses METAR data to mimic outside lighting and weather conditions using Dot
 
  * [ESP8266 Setup](ESP8266-Development-Environment-Setup)
  * [SSD1306 Setup](https://github.com/threeiem/esp8266-oled-ssd1306)
- * DotStar Setup
+ * [DotStar Setup](https://github.com/adafruit/Adafruit_DotStar)
