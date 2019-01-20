@@ -34,3 +34,6 @@ In the Arduino board manager search for: **`esp8266`**
 
 Click: **`Install`**
 
+# ESP8266 Documentation
+For the most up to date documentation on the ESP8266 for Arduino read the [documentation](https://arduino-esp8266.readthedocs.io/en/latest/index.html).
+
